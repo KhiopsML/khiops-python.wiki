@@ -94,11 +94,11 @@ This proposal also provides :
   - Fails if:
     - There is a table with no `key`.
 
-- `create_khiops_dictionary_domain(ds, forced_types=None)`
+- `create_khiops_dictionary_domain(ds, override_types=None)`
   - Creates a `DictionaryDomain` instance representing the schema of the dataset
   - Parameters:
     - `ds`: `FileDataset or PandasDataset`. The input dataset object.
-    - `overrid_types`: `dict` . A dictionary whose keys are table name. The values are `dict`'s whose
+    - `override_types`: `dict` . A dictionary whose keys are table name. The values are `dict`'s whose
       keys are column names and values are Khiops types.
       - Ex: `{ "Tweets": {"Body": "Text"} }`
   - Returns:
